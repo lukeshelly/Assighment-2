@@ -1,0 +1,8 @@
+1: Oct 10 10:15:22 server sshd: Failed password for admin from 192.168.1.10
+2: Oct 10 10:16:30 server sshd: Accepted password for user from 192.168.1.15
+4: Oct 10 10:18:55 server sshd: Failed password for root from 10.0.0.5
+6: Oct 10 10:22:30 server sshd: Failed login attempt from 192.168.1.20
+7: Oct 10 10:15:22 server sshd: Failed password for admin from 192.168.1.10
+8: Oct 10 10:16:30 server sshd: Accepted password for user from 192.168.1.15
+10: Oct 10 10:18:55 server sshd: Failed password for root from 10.0.0.5
+12: Oct 10 10:22:30 server sshd: Failed login attempt from 192.168.1.20
